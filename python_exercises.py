@@ -75,3 +75,34 @@ def middle_three(x):
 middle_three('JhonDipPeta')
 
 
+'''
+Q3: Append new string in the middle of a given string
+
+Practice Problem: Given two strings, s1 and s2, create a new string by appending s2 in the middle of s1.
+
+Given Input: 
+s1 = "Ault" 
+s2 = "Kelly"
+
+Expected Output: 
+AuKellylt
+
+Brainstorm:
+
+1. Find the middle position of string 1
+2. Identify the first and last part using slicing
+2. Concatenate the first of string 1, string 2 and last part of string 1
+
+'''
+
+def new_string(x, y):
+    # middle position of x
+    middle_pos = len(x) // 2
+
+    first_part =  x[:middle_pos]
+    last_part = x[middle_pos:]
+
+    result = first_part + y + last_part
+    print(result)
+
+new_string("Ault", "Kelly")
