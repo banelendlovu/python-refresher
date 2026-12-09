@@ -38,4 +38,40 @@ Practice Problem: Write a program to create a new string made of the middle thre
 Given Input: str1 = "JhonDipPeta"
 
 Expected Output: Dip
+
+Brainstorm:
+
+1. Check the length of the string to assess if it's odd or even
+2. If it's odd, i'll first find the middle poistion index
+3. Use the index to identify the index position before and after the middle index 
+4. For the one before the middle index, i'll seubtract 1 == first index
+5. For the one after the middle index, i'll add 1 == third index
+6. Use those index positions to identify the characters
+7. Concatenate the characters and print
+8. If the string is even, i'll make a print statement saying that the string length is even  
+
 '''
+
+x = ''
+
+def middle_three(x):
+
+    if len(x) % 2 != 0 and len(x) >= 3:
+        middle_pos = len(x) // 2 # middle position
+        middle_char = x[middle_pos]
+
+        first_pos = middle_pos - 1
+        first_char = x[first_pos]
+
+        third_pos = middle_pos + 1
+        third_char = x[third_pos]
+
+        result = first_char + middle_char + third_char
+        print(result)
+
+    else:
+        print('Input string must have an odd length of at least 3')
+
+middle_three('JhonDipPeta')
+
+
