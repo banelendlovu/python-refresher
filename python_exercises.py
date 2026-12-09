@@ -106,3 +106,48 @@ def new_string(x, y):
     print(result)
 
 new_string("Ault", "Kelly")
+
+'''
+Q4: Create a new string made of the first, middle, and last characters of each input string
+
+Practice Problem: Given two strings, s1 and s2, create a new string from the first, middle, and last characters of each input string.
+
+Given Input: 
+
+s1 = "America" 
+s2 = "Japan"
+
+Expected Output: AJrpan
+
+Brainstorm:
+
+1. Identify the first and last characters of each string
+2. Identify the middle position and character of each string
+3. Concatenate the characters of each strings by position
+4. Handle empty strings (edge case)
+
+'''
+
+def combined_string(a, b):
+
+    # Handle empty strings
+    if not a.strip() or not b.strip():
+        print('String is empty or contains only whitespace')
+
+    else:
+        # first characters of each string
+        first_a = a[0]
+        first_b = b[0]
+
+        # middle characters of each string
+        mid_a = a[len(a) // 2]
+        mid_b = b[len(b) // 2]
+
+        # last characters of each string
+        last_a = a[-1]
+        last_b = b[-1]
+
+        result = first_a + first_b + mid_a + mid_b + last_a + last_b
+        print(result)
+
+combined_string("America", "Japan")
