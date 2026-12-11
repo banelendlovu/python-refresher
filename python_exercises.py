@@ -151,3 +151,87 @@ def combined_string(a, b):
         print(result)
 
 combined_string("America", "Japan")
+
+'''
+Q5: Reverse a given string
+
+Practice Problem: Write a program to reverse a given string.
+
+Given Input: 
+str1 = "PYnative"
+
+Expected Output: 
+evitanYP
+
+Brainstorm: 
+
+1. Create a function called reverse
+2. Use slicing to reverse string
+
+'''
+
+def reverse(n):
+    result = n[::-1]
+    print(result)
+
+reverse('PYnative')
+
+'''
+Q6: Find the last position of a given substring
+
+Practice Problem: Write a program to find the last index of the substring “Emma” in a given string.
+
+Given Input: 
+str1 = "Emma is a data scientist who knows Python. Emma works at google."
+
+Expected Output: 
+Last occurrence of Emma starts at index 43
+
+Brainstorm:
+
+1. Use rfind() to find the last occurrence of the substring
+2. Store the returned index in a variable
+3. Use an f-string to display the result
+
+'''
+
+def index_find(n):
+    position = n.rfind('Emma')
+    print(f'Last occurrence of Emma starts at index {position}')
+
+index_find("Emma is a data scientist who knows Python. Emma works at google")
+
+'''
+Q7: Split a string on hyphens
+
+Practice Problem: Write a program to split a given string on hyphens and display each substring.
+
+Given Input: 
+str1 = "Emma-is-a-data-scientist"
+
+Expected Output:
+Displaying each substring: 
+Emma
+is
+a
+data
+scientist
+
+Brainstorm:
+
+1. Create a funtion called substring
+2. I'll use the split() method to remove the hyphen and create a list of strings
+3. Save this as a variable called new
+4. Use a for loop to print each element of new
+
+'''
+
+def substring(n):
+    new = n.split('-')
+    return new
+
+result = substring('Emma-is-a-data-scientist')
+
+for word in result:
+    print(word)
+
